@@ -6,8 +6,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from time import sleep
 
 
-ACCOUNT_EMAIL = "leannan@test.com"
-ACCOUNT_PASSWORD = "snackandlift"
+
 GYM_URL = "https://appbrewery.github.io/gym/"
 
 chrome_options = webdriver.ChromeOptions()
